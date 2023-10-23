@@ -1,3 +1,16 @@
+# xkcd comics fetched using terminal 🥳
+
+Hey 👋
+This is a small project, made with python to fetch a comic of your choice from the thousands of xkcd comic stack using the existing xkcd api.
+
+
+# Table of Contents
+1. [Cool Stuff](#cool-stuff)
+2. [Yet To Come](#yet-to-come)
+3. [Requirements](#requirements)
+4. [Demo](#demo)
+
+
 ## Cool stuff: 
 <a name="cool-stuff"></a>
 - currently has quick look integration 🤯🤯
@@ -11,6 +24,15 @@
   - 📩 Creating a sharing option. Send your favourite comics to your friends with a few clicks!
   - Umm...A neat interface cuz I dont want get myself using tkinter or some other boring looking tool.
 - There was supposed to be an `install.sh` script to add the `xkcd.sh` script to your alias but that didn't seem to work cuz idk how to do that
+  <br /><br />
+
+### Tabulated stuff for professionalism 🫡
+  |ツ|**Feature**|**Progress**|
+  ---|---|---
+  |💾|Local Storage Option|🔘|
+  |❤️|Liking\Bookmarking option to save comic no and not on local storage|🔘|
+  |📩|Sharing feature (undecided)|WAP|
+  |🤔|Flask generated page|TBA|
 
 
 ## Requirements 
